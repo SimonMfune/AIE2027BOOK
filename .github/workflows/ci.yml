@@ -17,7 +17,8 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
-          cache: pip
+          cache: pip                  # reuse downloads between runs
+          cache-dependency-path: requirements/*.txt
       - run: pip install -r requirements/ci.txt
       - run: ruff check ch07 labs/lab07
       - run: pytest -q ch07/listing_07_02.py labs/lab06 labs/lab07
