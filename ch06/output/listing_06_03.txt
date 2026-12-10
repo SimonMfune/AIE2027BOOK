@@ -1,0 +1,5 @@
+Built HNSW index in 6.5 s
+efSearch  16: recall@10 0.70, 0.04 ms per query
+efSearch  64: recall@10 0.96, 0.09 ms per query
+efSearch 256: recall@10 1.00, 0.25 ms per query
+Exact search:  recall@10 1.00, 1.15 ms per query

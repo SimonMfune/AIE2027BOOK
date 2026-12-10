@@ -1,0 +1,3 @@
+SGD                loss after 60 steps: 0.00132
+SGD with momentum  loss after 60 steps: 0.00002
+Adam               loss after 60 steps: 0.00241

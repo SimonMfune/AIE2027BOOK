@@ -1,0 +1,2 @@
+Ran 12 epochs
+Test accuracy: 0.877

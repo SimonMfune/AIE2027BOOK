@@ -1,0 +1,7 @@
+   amount_k  income_k  term_months district     employment  previous_loans
+0      14.7      5.86            6   Kasama  self-employed               1
+1      18.9      5.02           12    Kitwe       salaried               2
+2      31.6      7.98           12    Ndola       salaried               0
+Default rate: 0.030
+Transformed shape: (6000, 12)
+['num__amount_k', 'num__income_k', 'num__term_months', 'num__previous_loans', 'cat__district_Chipata', 'cat__district_Kasama']

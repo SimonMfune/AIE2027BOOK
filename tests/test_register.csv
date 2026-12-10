@@ -1,0 +1,15 @@
+listing_id,file,test_type,status,tested_by,date,environment,notes
+1.8,ch01/listing_01_08.py,network,pass,SM,29 Nov 2026,"LECT_SM_LP, with internet access",Calls the World Bank Indicators API; no key needed. Output captured to ch01/output/
+1.11,ch01/listing_01_11.py,network,pass,SM,29 Nov 2026,"LECT_SM_LP, with internet access",Calls the World Bank Indicators API with httpx; uses mrnev=1 to get the latest non-empty value. Output captured to ch01/output/
+4.11,ch04/listing_04_11.py,network,pass,SM,29 Nov 2026,"LECT_SM_LP, Windows, Python 3.13, with internet access","Downloaded pretrained ResNet-18 weights (44.7 MB). Stage 1 82 s, stage 2 229 s on CPU. Output captured to ch04/output/"
+5.2,ch05/listing_05_02.py,network,pass,SM,30 Nov 2026,"LECT_SM_LP, Windows, Python 3.13",Tokeniser Qwen/Qwen3-4B from Hugging Face. Output captured to ch05/output/
+5.5,ch05/listing_05_05.py,network,pass,SM,30 Nov 2026,"LECT_SM_LP, Windows, Python 3.13",Embedding model sentence-transformers/all-MiniLM-L6-v2 from Hugging Face. Output captured to ch05/output/
+5.10,ch05/listing_05_10.py,credentials,pass,SM,7 Dec 2026,"LECT_SM_LP, Windows, Python 3.13","Hosted model gemini-3.5-flash-lite through the Gemini API chat-completions endpoint, reasoning effort low. Output captured to ch05/output/"
+5.12,ch05/listing_05_12.py,network,pass,SM,7 Dec 2026,"LECT_SM_LP, Windows, Python 3.13, CPU only (16 GB RAM, integrated GPU)",Local model qwen3:4b served by Ollama. Reasoning still generated and removed by ChatAPI. Output captured to ch05/output/
+6.2,ch06/listing_06_02.py,credentials,pass,SM,8 Dec 2026,"LECT_SM_LP, Windows, Python 3.13","Hosted model through the Gemini API chat-completions endpoint. First text 1.37 s, whole reply 1.63 s. Reply wrapped at 84 characters for print. Output captured to ch06/output/"
+6.10,ch06/listing_06_10.py,network,pass,SM,8 Dec 2026,"LECT_SM_LP, Windows, Python 3.13, CPU only",cross-encoder/ms-marco-MiniLM-L6-v2 (90.9 MB download). MRR 0.910 to 0.960. Download progress lines omitted. Output captured to ch06/output/
+7.4,ch07/Dockerfile.predict,docker,pending,SM,,LECT_SM_LP,Build and run the prediction image; call /health and /predict. Image layout tested here in a plain venv on 8 Dec 2026 (no Docker Hub access)
+7.5,ch07/compose.yaml,docker,pending,SM,,LECT_SM_LP,docker compose up --build for both services. compose config validated here
+7.6,ch07/listing_07_06.py,credentials,pending,SM,,LECT_SM_LP,Push to ECR in af-south-1. API calls validated here against moto
+7.7,ch07/listing_07_07.py,credentials,pending,SM,,LECT_SM_LP,Fargate service in af-south-1; capture the printed URL and a /health call. Validated here against moto
+7.8,.github/workflows/ci.yml,github,pending,SM,,LECT_SM_LP,Test and build jobs must pass; deploy job after setup_github_oidc.py

@@ -1,0 +1,7 @@
+call 1: total spent USD 0.000701
+call 2: total spent USD 0.001403
+call 3: refused (spent USD 0.0014 of 0.0008)
+call 4: refused (spent USD 0.0014 of 0.0008)
+call 5: refused (spent USD 0.0014 of 0.0008)
+{"time": "2026-12-07T19:30:47", "feature": "field_guide_qa", "in": 5, "out":
+280, "seconds": 0.0, "usd": 0.000701}

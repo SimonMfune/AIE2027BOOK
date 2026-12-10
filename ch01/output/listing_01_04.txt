@@ -1,0 +1,2 @@
+Observation(country='ZMB', year=2023, value=6.2)
+Rejected: country must be a 3-letter ISO code, got 'Zambia'

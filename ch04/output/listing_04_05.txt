@@ -1,0 +1,7 @@
+a @ b = [[3.0, 3.0], [7.0, 7.0]]  dtype: torch.float32  device: cpu
+From NumPy and back: [[2.0, 4.0], [6.0, 8.0]]
+Using device: cpu
+Autograd gradient: [-11.16, -22.33, -33.49]
+By the formula:    [-11.16, -22.33, -33.49]
+After a second backward(): [-22.33, -44.66, -66.99]
+After zero_(): [0.0, 0.0, 0.0]

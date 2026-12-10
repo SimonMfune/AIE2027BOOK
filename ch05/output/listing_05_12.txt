@@ -1,0 +1,7 @@
+Reply in 40.5 s, 309 tokens:
+An insurance excess is the fixed amount you must pay out of pocket before your insurance covers the remaining costs of a claim.
+C01: valid after 1 attempt(s), 21.3 s
+C02: valid after 1 attempt(s), 11.8 s
+C03: valid after 1 attempt(s), 10.6 s
+C04: valid after 1 attempt(s), 12.1 s
+C05: valid after 1 attempt(s), 9.9 s

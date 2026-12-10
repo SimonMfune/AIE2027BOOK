@@ -1,0 +1,3 @@
+Best C: 0.1
+Best cross-validated F1: 0.982
+F1 on the untouched test set: 0.983

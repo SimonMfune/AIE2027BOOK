@@ -1,0 +1,4 @@
+Original shape:  (178, 13)
+Projected shape: (178, 2)
+Share of variance kept by each component: [0.362 0.192 0.111 0.071]
+First two together: 55.4%

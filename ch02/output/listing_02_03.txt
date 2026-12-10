@@ -1,0 +1,2 @@
+short_seed  dot =   4.0  cosine = 1.00  distance =  1.41
+long_mixed  dot =  11.0  cosine = 0.61  distance = 12.04

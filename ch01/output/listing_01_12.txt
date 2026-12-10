@@ -1,0 +1,4 @@
+Loop:          13.2 ms
+Vectorised:     1.1 ms
+Speed-up:   about 12 times
+Same total: True

@@ -1,0 +1,2 @@
+prompt_id,chapter,location,pattern,prompt_file,provider,model,date_tested,tested_by,output_file,critique_summary,phase7_rerun_date,meaning_changed
+P5.1,5,Section 5.6 Prompt Lab,few-shot extraction to JSON,prompts/P5.1.txt,"Google (Gemini API, free tier, chat-completions endpoint)","gemini-3.5-flash-lite, reasoning effort low",7 Dec 2026,SM,prompts/P5.1_output.txt,"All scored fields correct; policy number null as required; laptop left out of amount as the email says; weaknesses: no way to mark an approximate amount, location kept as free text",,

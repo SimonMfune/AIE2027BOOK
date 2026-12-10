@@ -1,0 +1,4 @@
+Mean:   K7,320
+Median: K5,003
+Std (ddof=1): K7,883
+After one extreme value: mean K9,311, median K5,007

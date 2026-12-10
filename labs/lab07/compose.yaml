@@ -1,0 +1,19 @@
+# Lab 7: the gateway and both services. Only the gateway is published.
+# From the repository root:  docker compose -f labs/lab07/compose.yaml up --build
+services:
+  gateway:
+    build: {context: ../.., dockerfile: labs/lab07/Dockerfile.gateway}
+    ports: ["8000:8000"]
+    environment:
+      PREDICT_URL: http://predict:8000      # Compose gives each service a hostname
+      ASSISTANT_URL: http://assistant:8000
+    env_file: ../../.env                    # GATEWAY_KEY
+    depends_on: [predict, assistant]
+    restart: unless-stopped
+  predict:
+    build: {context: ../.., dockerfile: ch07/Dockerfile.predict}
+    restart: unless-stopped
+  assistant:
+    build: {context: ../.., dockerfile: ch07/Dockerfile.assistant}
+    env_file: ../../.env                    # LLM_* settings
+    restart: unless-stopped

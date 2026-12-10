@@ -1,0 +1,6 @@
+Intercept: 151.7
+  s1     -918.5
+  s5      695.8
+  bmi     532.0
+  s2      508.3
+R-squared on the test set: 0.48

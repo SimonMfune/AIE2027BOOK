@@ -1,0 +1,8 @@
+  country  year     GDP  LIFE              region         income_group
+0     AAA  2023  1450.5  62.1  Sub-Saharan Africa  Lower middle income
+1     BBB  2023     NaN  58.4  Sub-Saharan Africa           Low income
+2     CCC  2023  7020.8  70.9          South Asia  Upper middle income
+region
+South Asia            70.9
+Sub-Saharan Africa    60.2
+Name: LIFE, dtype: float64

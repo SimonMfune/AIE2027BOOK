@@ -1,0 +1,6 @@
+Softmax: [0.659 0.242 0.099]
+Same after adding 1000 to every score: [0.659 0.242 0.099]
+Naive version with +1000: [nan nan nan]
+Loss if the true class is 0: 0.417
+Loss if the true class is 2: 2.317
+Loss when guessing evenly over 10 classes: 2.303

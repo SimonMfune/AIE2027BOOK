@@ -1,0 +1,5 @@
+['maize']
+['maize', 'cassava']
+['maize']
+['cassava']
+['soya', 'beans']

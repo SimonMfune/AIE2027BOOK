@@ -1,0 +1,2 @@
+Average precision on the test set: 0.324
+Saved loan_pipeline.joblib; reloaded predictions identical: True

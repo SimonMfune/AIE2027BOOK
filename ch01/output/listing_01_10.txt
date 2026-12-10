@@ -1,0 +1,7 @@
+First run:
+  fetching page 1
+  fetching page 2
+  fetching page 3
+  7 records
+Second run:
+  7 records

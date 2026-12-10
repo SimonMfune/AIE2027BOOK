@@ -1,0 +1,3 @@
+Transactions flagged: 21,222
+Share of flags that are fraud (simulated): 0.046
+Share of flags that are fraud (Bayes' rule): 0.047

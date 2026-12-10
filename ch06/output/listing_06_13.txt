@@ -1,0 +1,13 @@
+{"type": "function", "function": {"name": "get_price", "description": "Look up
+the latest Kulima Trust market-day price for a crop.", "parameters":
+{"description": "Look up the latest Kulima Trust market-day price for a crop.",
+"properties": {"crop": {"enum": ["maize", "soybean", "groundnut"], "title":
+"Crop", "type": "string"}, ... 
+
+get_price: {"kwacha_per_bag": 320}
+log_scouting: {"saved": true, "damaged_share": 0.28, "act": true}
+log_scouting: {"error": "invalid arguments", "problems": ["arguments: Value
+    error, plants_damaged is more than plants_checked"]}
+get_price: {"error": "invalid arguments", "problems": ["crop: Input should be
+    'maize', 'soybean' or 'groundnut'"]}
+delete_field: {"error": "unknown tool 'delete_field'"}

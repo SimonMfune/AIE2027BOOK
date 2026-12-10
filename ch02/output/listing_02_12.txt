@@ -1,0 +1,3 @@
+raw feature, lr = 0.3        diverged
+raw feature, lr = 0.00001    slope =   0.904  intercept =    0.01
+standardised, lr = 0.3       slope =   0.815  intercept =   18.65

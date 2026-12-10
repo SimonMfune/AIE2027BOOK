@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Secrets
+.env
+
+# Large or generated files
+*.pt
+*.pth
+*.joblib
+# ...except the small Lab 3 pipeline, which the Chapter 7 images need
+!models/lab03_pipeline.joblib
+mlruns/
+mlflow.db
+.DS_Store
+
+# Downloaded datasets (fetch with the lab scripts)
+data/fashion/

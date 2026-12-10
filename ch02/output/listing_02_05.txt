@@ -1,0 +1,3 @@
+Bernoulli: share of yes = 0.309
+Binomial:  mean = 29.98, std = 4.57
+Averages:  mean = 0.501, std = 0.053

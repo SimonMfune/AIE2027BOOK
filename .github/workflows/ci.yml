@@ -1,0 +1,53 @@
+# Listing 7.8  Test, build and deploy with GitHub Actions  (.github/workflows/ci.yml)
+# requires: github
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements/ci.txt
+      - run: ruff check ch07 labs/lab07
+      - run: pytest -q ch07/listing_07_02.py labs/lab06 labs/lab07
+
+  build:
+    needs: test                       # only build code that passed its tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - run: docker build -f ch07/Dockerfile.predict -t income-api .
+      - run: docker build -f ch07/Dockerfile.assistant -t guide-api .
+      - run: docker build -f labs/lab07/Dockerfile.gateway -t gateway .
+
+  deploy:
+    needs: build
+    # Only for pushes to main, and only once the AWS role has been set up
+    if: github.event_name == 'push' && vars.AWS_ROLE_ARN != ''
+    runs-on: ubuntu-latest
+    environment: production           # can require a person's approval
+    permissions:
+      contents: read
+      id-token: write                 # lets the job ask AWS for short-lived keys
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - uses: aws-actions/configure-aws-credentials@v6
+        with:
+          role-to-assume: ${{ vars.AWS_ROLE_ARN }}
+          aws-region: af-south-1
+      - run: pip install boto3==1.44.20
+      - run: python labs/lab07/deploy.py

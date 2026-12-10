@@ -1,0 +1,8 @@
+threshold 0.45: declines 0 of 5 unanswerable, 0 of 25 answerable
+threshold 0.55: declines 4 of 5 unanswerable, 0 of 25 answerable
+threshold 0.65: declines 4 of 5 unanswerable, 4 of 25 answerable
+Q26  0.52  page 19  What is the current price of a bag of Compound D?
+Q27  0.46  page  8  How often should I water tomato seedlings?
+Q28  0.50  page 19  What vaccine do my chickens need against Newcastle disease?
+Q29  0.66  page  6  How should I design a drip irrigation system for one hectare?
+Q30  0.52  page  3  Which sorghum variety gives the highest yield in Region I?

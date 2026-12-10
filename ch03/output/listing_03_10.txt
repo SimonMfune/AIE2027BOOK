@@ -1,0 +1,8 @@
+Missing incomes: 602 of 6000
+Median learned from training data: 5.29
+['income_k' 'missingindicator_income_k']
+[ nan  nan 6.65 3.3 ]
+[[5.29 1.  ]
+ [5.29 1.  ]
+ [6.65 0.  ]
+ [3.3  0.  ]]

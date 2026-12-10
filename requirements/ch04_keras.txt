@@ -1,0 +1,5 @@
+# Only for the two Keras Framework Sidebars in Chapter 4 (ch04/keras_*.py).
+# Install in a separate virtual environment from requirements/ch04.txt.
+numpy==2.5.5
+tensorflow-cpu==2.21.0
+keras==3.15.1

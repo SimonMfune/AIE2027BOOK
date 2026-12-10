@@ -1,0 +1,17 @@
+# Listing 7.5  Running both services with Docker Compose  (ch07/compose.yaml)
+# requires: docker
+# From the repository root:  docker compose -f ch07/compose.yaml up --build
+services:
+  predict:
+    build:
+      context: ..                      # the repository root
+      dockerfile: ch07/Dockerfile.predict
+    ports: ["8001:8000"]               # host port 8001 -> container port 8000
+    restart: unless-stopped
+  assistant:
+    build:
+      context: ..
+      dockerfile: ch07/Dockerfile.assistant
+    ports: ["8002:8000"]
+    env_file: ../.env                  # LLM_* settings; never copied into the image
+    restart: unless-stopped

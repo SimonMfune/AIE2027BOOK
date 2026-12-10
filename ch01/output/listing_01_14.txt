@@ -1,0 +1,5 @@
+  country  year     GDP  LIFE
+0     AAA  2022  1390.0   NaN
+1     AAA  2023  1450.5  62.1
+2     BBB  2023     NaN  58.4
+3     CCC  2023  7020.8  70.9

@@ -1,0 +1,3 @@
+generator
+{'district': 'Lusaka', 'kg': '0'}
+Total: 4,900,000 kg

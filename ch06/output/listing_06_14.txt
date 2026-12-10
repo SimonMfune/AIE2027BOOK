@@ -1,0 +1,3 @@
+tool: market_price: Latest Kulima Trust market-day price, in kwacha per 50 kg bag.
+   inputs: ['crop', 'district']
+result: {"kwacha_per_bag": 610}

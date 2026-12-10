@@ -1,0 +1,5 @@
+Stage 1 trainable parameters: 5,130
+Stage 1 (head only): val acc 0.790 in 82 s
+Stage 2 trainable parameters: 8,398,858
+Stage 2 (last block too): val acc 0.885 in 229 s
+Test accuracy: 0.870

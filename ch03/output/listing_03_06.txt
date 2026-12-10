@@ -1,0 +1,5 @@
+worst concave points   0.026 (std 0.014)
+worst perimeter        0.022 (std 0.013)
+worst area             0.017 (std 0.011)
+mean texture           0.013 (std 0.008)
+worst radius           0.012 (std 0.009)

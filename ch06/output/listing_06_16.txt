@@ -1,0 +1,8 @@
+vector, 80-word chunks   hit rate@5 0.96   MRR 0.888
+hybrid, 80-word chunks   hit rate@5 0.96   MRR 0.910
+vector, 200-word chunks  hit rate@5 0.96   MRR 0.920
+
+Rank of first correct page, vector -> hybrid:
+   Q18: 2 -> 1
+   Q21: 5 -> 4
+Never found by any: ['Q25']

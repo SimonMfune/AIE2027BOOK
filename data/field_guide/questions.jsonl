@@ -1,0 +1,30 @@
+{"id": "Q01", "question": "How much rain does Region I get in a year?", "answerable": true, "pages": [3], "answer": "About 600 to 800 mm"}
+{"id": "Q02", "question": "How long is the growing season on the central plateau?", "answerable": true, "pages": [3], "answer": "About 100 to 140 days"}
+{"id": "Q03", "question": "Why are many soils in the north acidic?", "answerable": true, "pages": [3, 5], "answer": "The long rains wash nutrients out of the soil"}
+{"id": "Q04", "question": "What are the three principles of conservation agriculture?", "answerable": true, "pages": [4], "answer": "Minimal soil disturbance, permanent soil cover, crop rotation"}
+{"id": "Q05", "question": "Should I burn the old maize stalks before the rains?", "answerable": true, "pages": [4], "answer": "No, leave residues on the surface"}
+{"id": "Q06", "question": "Can I put lime and urea on the field together?", "answerable": true, "pages": [5], "answer": "No, some nitrogen is lost to the air"}
+{"id": "Q07", "question": "How many maize plants should there be in one hectare?", "answerable": true, "pages": [6], "answer": "About 50,000"}
+{"id": "Q08", "question": "What spacing should I use when planting maize?", "answerable": true, "pages": [6], "answer": "75 cm between rows, 25 cm between plants, one seed per station"}
+{"id": "Q09", "question": "How deep should maize seed be planted?", "answerable": true, "pages": [6], "answer": "5 to 8 cm"}
+{"id": "Q10", "question": "Which basal fertiliser is used for maize and at what rate?", "answerable": true, "pages": [7], "answer": "Compound D (10:20:10), about 200 kg per hectare"}
+{"id": "Q11", "question": "When do I top dress maize with urea?", "answerable": true, "pages": [7], "answer": "When knee-high, four to six weeks after emergence"}
+{"id": "Q12", "question": "How many times should I weed maize in the first six weeks?", "answerable": true, "pages": [8], "answer": "At least twice"}
+{"id": "Q13", "question": "At which growth stage does drought hurt maize yield most?", "answerable": true, "pages": [8], "answer": "Tasselling and silking"}
+{"id": "Q14", "question": "How do I recognise a fall armyworm caterpillar?", "answerable": true, "pages": [9], "answer": "Pale upside-down Y on the head; four dark spots in a square on the second-last segment"}
+{"id": "Q15", "question": "What time of day is best for finding armyworm caterpillars?", "answerable": true, "pages": [9], "answer": "Early morning or late afternoon"}
+{"id": "Q16", "question": "How many plants should I check when scouting a field for armyworm?", "answerable": true, "pages": [10], "answer": "50: five points in a W, 10 plants at each"}
+{"id": "Q17", "question": "What can I do about armyworm without buying chemicals?", "answerable": true, "pages": [10], "answer": "Crush eggs and young caterpillars; put sand, ash or soil into the whorl"}
+{"id": "Q18", "question": "What row spacing is recommended for groundnuts?", "answerable": true, "pages": [11], "answer": "45 cm between rows, 15 cm between plants"}
+{"id": "Q19", "question": "What should I do with soybean inoculant before planting?", "answerable": true, "pages": [12], "answer": "Treat the seed just before planting, keep inoculant cool, plant the same day"}
+{"id": "Q20", "question": "How long should cassava cuttings be?", "answerable": true, "pages": [13], "answer": "20 to 25 cm"}
+{"id": "Q21", "question": "How can I tell that maize is mature?", "answerable": true, "pages": [14], "answer": "A black layer forms at the base of the grain"}
+{"id": "Q22", "question": "What moisture level should maize grain be dried to before storage?", "answerable": true, "pages": [15], "answer": "Below 13.5 percent"}
+{"id": "Q23", "question": "Does cooking remove aflatoxin from maize?", "answerable": true, "pages": [16], "answer": "No"}
+{"id": "Q24", "question": "What does the larger grain borer do to stored maize?", "answerable": true, "pages": [17], "answer": "Bores into the grain and turns it to powder"}
+{"id": "Q25", "question": "In which months is maize harvested?", "answerable": true, "pages": [20], "answer": "April to May", "note": "Only on the scanned calendar page"}
+{"id": "Q26", "question": "What is the current price of a bag of Compound D?", "answerable": false, "pages": [], "answer": "", "note": "Page 2 says the guide gives no prices"}
+{"id": "Q27", "question": "How often should I water tomato seedlings?", "answerable": false, "pages": [], "answer": "", "note": "Vegetables are out of scope"}
+{"id": "Q28", "question": "What vaccine do my chickens need against Newcastle disease?", "answerable": false, "pages": [], "answer": "", "note": "Livestock is out of scope"}
+{"id": "Q29", "question": "How should I design a drip irrigation system for one hectare?", "answerable": false, "pages": [], "answer": "", "note": "Irrigation schemes are out of scope"}
+{"id": "Q30", "question": "Which sorghum variety gives the highest yield in Region I?", "answerable": false, "pages": [], "answer": "", "note": "Sorghum is mentioned but no varieties are named"}

@@ -1,0 +1,3 @@
+Training images: 60,000  Test images: 10,000
+One image: (1, 28, 28)  label: 9 Ankle boot
+Images per class in training: [6000, 6000, 6000, 6000, 6000, 6000, 6000, 6000, 6000, 6000]

@@ -1,0 +1,1 @@
+Trainable parameters: 235,146

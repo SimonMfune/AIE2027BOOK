@@ -1,0 +1,7 @@
+X: (4, 3)  W: (3, 2)  X @ W: (4, 2)
+[[ 3.  3.]
+ [12. 12.]
+ [21. 21.]
+ [30. 30.]]
+3.0 3.0
+Error: matmul: Input operand 1 has a mismatch in its core dimension 0, with gufunc signature (n?,k),(k,m?)->(n?,m?) (size 4 is different from 2)

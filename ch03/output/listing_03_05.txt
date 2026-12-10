@@ -1,0 +1,3 @@
+single tree        test accuracy 0.937
+random forest      test accuracy 0.958
+gradient boosting  test accuracy 0.972

@@ -1,0 +1,12 @@
+First merges: [('e', '</w>'), ('s', '</w>'), ('t', 'h'), ('o', 'n'), ('d', '</w>'), ('a', 'n')]
+Tokens: ['everyone</w>', 'has</w>', 'the</w>', 'right</w>', 'to</w>', 'in', 'su', 'r', 'ance</w>', '.</w>']
+
+Article 1 of the UDHR  words tokens vs English
+English                   32     54       1.00
+Bemba                     24    115       2.13
+Nyanja                    26    107       1.98
+Tonga                     23    128       2.37
+Lozi                      35    114       2.11
+Kaonde                    21    103       1.91
+Lunda                     22    107       1.98
+Luvale                    18    105       1.94

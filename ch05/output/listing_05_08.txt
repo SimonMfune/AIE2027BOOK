@@ -1,0 +1,8 @@
+Next word after 'The claim was ...'
+              approved      paid   delayed  rejected  reviewed    banana
+T = 0.2          0.924     0.076     0.001     0.000     0.000     0.000
+T = 1.0          0.487     0.295     0.109     0.066     0.040     0.003
+T = 1.5          0.389     0.279     0.143     0.102     0.073     0.014
+top-p 0.9        0.509     0.309     0.114     0.069     0.000     0.000
+T = 0.2: 'banana' drawn 0 times in 1,000
+T = 1.5: 'banana' drawn 13 times in 1,000

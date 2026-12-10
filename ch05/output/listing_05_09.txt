@@ -1,0 +1,1 @@
+Completion(text='{"claim_type": "motor"}', input_tokens=6, output_tokens=2, seconds=0.0)

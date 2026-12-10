@@ -1,0 +1,13 @@
+# Keep secrets, data downloads and local clutter out of every image build.
+.env
+.git
+**/__pycache__
+**/*.pyc
+.venv
+venv
+mlruns
+mlflow.db
+data/fashion
+**/output
+labs/**/results.csv
+labs/**/calls.jsonl

@@ -1,0 +1,8 @@
+Output shape: (1, 4, 8)
+Attention weights:
+ [[0.12 0.74 0.11 0.03]
+ [0.26 0.27 0.17 0.31]
+ [0.34 0.02 0.19 0.46]
+ [0.2  0.62 0.1  0.07]]
+causal=False: largest difference from PyTorch's version 2.4e-07
+causal=True: largest difference from PyTorch's version 2.4e-07

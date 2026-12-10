@@ -1,0 +1,3 @@
+Cheapest threshold on validation data: 0.25
+Test cost at threshold 0.5: K153,450
+Test cost at threshold 0.25: K114,000

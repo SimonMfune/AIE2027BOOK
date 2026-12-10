@@ -1,0 +1,5 @@
+approved: answer='Logged: 28% damaged, so act now.'
+   record actually saved: True
+declined: answer='Logged: 28% damaged, so act now.'
+   record actually saved: False
+stuck model: repeated call to get_price

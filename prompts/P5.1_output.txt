@@ -1,0 +1,10 @@
+{
+  "policy_number": null,
+  "claimant_name": "Frank Kabwe",
+  "claim_type": "motor",
+  "incident_date": "2026-11-10",
+  "amount_zmw": 12100,
+  "location": "outside the Levy mall"
+}
+
+[validation: passed]

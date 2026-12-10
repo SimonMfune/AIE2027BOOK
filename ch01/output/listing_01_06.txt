@@ -1,0 +1,3 @@
+INFO wbclient: Loading 1200 rows
+INFO wbclient: Loading 0 rows
+WARNING wbclient: No rows to load

@@ -1,0 +1,3 @@
+{'maize': 3, 'price': 3, 'up': 2, 'down': 1, 'soya': 1, 'stock': 1, 'low': 1}
+[('maize', 3), ('price', 3), ('up', 2)]
+True

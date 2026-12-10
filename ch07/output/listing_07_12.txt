@@ -1,0 +1,2 @@
+first run: 0.11 s; total so far: 4 hits, 2 misses
+second run: 0.00 s; total so far: 10 hits, 2 misses

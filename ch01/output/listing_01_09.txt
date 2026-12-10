@@ -1,0 +1,7 @@
+Attempt 1 failed (connection reset); retrying in 0.5 s
+Attempt 2 failed (connection reset); retrying in 1.0 s
+200 OK
+Attempt 1 failed (connection reset); retrying in 0.5 s
+Attempt 2 failed (connection reset); retrying in 1.0 s
+Attempt 3 failed (connection reset); retrying in 2.0 s
+Gave up after 4 attempts

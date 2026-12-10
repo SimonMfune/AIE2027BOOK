@@ -1,0 +1,3 @@
+Trainable parameters: 50,378
+Best epoch 14 of 15; training took 302 s
+Test accuracy: 0.919

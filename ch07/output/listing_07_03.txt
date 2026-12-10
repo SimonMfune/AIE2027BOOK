@@ -1,0 +1,4 @@
+How many maize plants per hectare?  (pages 6,7,13)
+   pieces: ['About ', '50,000 ', 'plants ', 'per ', 'hectare ', '[page 6].']
+Price of tomatoes?  (pages 3,7,10,19)
+   pieces: ['NOT IN GUIDE']

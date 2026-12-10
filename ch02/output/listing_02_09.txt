@@ -1,0 +1,3 @@
+Accuracy A = 0.862, B = 0.872, difference = +0.010
+95% interval for B - A: -0.010 to +0.030
+Interval includes zero: True

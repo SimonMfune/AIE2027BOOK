@@ -1,0 +1,21 @@
+epoch  1  train loss 0.548  val loss 0.404  val acc 0.850
+epoch  2  train loss 0.395  val loss 0.362  val acc 0.870
+epoch  3  train loss 0.356  val loss 0.339  val acc 0.878
+epoch  4  train loss 0.336  val loss 0.333  val acc 0.880
+epoch  5  train loss 0.316  val loss 0.336  val acc 0.875
+epoch  6  train loss 0.305  val loss 0.316  val acc 0.883
+epoch  7  train loss 0.290  val loss 0.308  val acc 0.888
+epoch  8  train loss 0.279  val loss 0.311  val acc 0.890
+epoch  9  train loss 0.272  val loss 0.308  val acc 0.887
+epoch 10  train loss 0.262  val loss 0.307  val acc 0.891
+epoch 11  train loss 0.254  val loss 0.297  val acc 0.890
+epoch 12  train loss 0.245  val loss 0.308  val acc 0.892
+epoch 13  train loss 0.242  val loss 0.305  val acc 0.890
+epoch 14  train loss 0.233  val loss 0.290  val acc 0.896
+epoch 15  train loss 0.226  val loss 0.305  val acc 0.896
+epoch 16  train loss 0.224  val loss 0.317  val acc 0.890
+epoch 17  train loss 0.218  val loss 0.318  val acc 0.894
+Stopped early: no improvement for 3 epochs
+Best epoch 14 of 17; training took 22 s
+Test accuracy: 0.887
+Reloaded model gives the same accuracy: True

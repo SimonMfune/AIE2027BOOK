@@ -1,0 +1,11 @@
+Embedding shape: (20, 8)
+
+Query: my car was hit on the road
+  0.87  C08  motor      Date: 15 October 2026
+  0.83  C12  motor      My windscreen was cracked by a stone from a truc
+  0.79  C01  motor      I was involved in an accident on Great East Road
+
+Query: water leaking from the ceiling
+  0.95  C02  household  A pipe burst in the ceiling of our house in Kabu
+  0.92  C13  household  I wish to report water damage to my flat in Rhod
+  0.47  C06  household  Thieves broke into our house in Chelston on 19/1

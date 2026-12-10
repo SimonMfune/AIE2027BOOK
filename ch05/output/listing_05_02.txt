@@ -1,0 +1,14 @@
+Vocabulary size: 151,643
+Pieces: ['Everyone', 'Ġhas', 'Ġthe', 'Ġright', 'Ġto', 'Ġinsurance', '.']
+
+Article 1 of the UDHR  tokens vs English
+English                    33       1.00
+Bemba                      62       1.88
+Nyanja                     63       1.91
+Tonga                      71       2.15
+Lozi                       57       1.73
+Kaonde                     52       1.58
+Lunda                      56       1.70
+Luvale                     55       1.67
+
+Claim emails: 1,497 tokens in total, 75 on average, 104 at most

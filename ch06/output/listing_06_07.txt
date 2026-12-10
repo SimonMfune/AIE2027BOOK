@@ -1,0 +1,17 @@
+How many maize plants per hectare?
+   reply: About 50,000 plants per hectare [page 6].
+   retrieved [6, 7, 13], cited [6], declined=False
+   problem: none
+Which fertiliser for maize?
+   reply: Use Compound D at planting [page 7] and urea later [page 12].
+   retrieved [2, 4, 7, 13], cited [7, 12], declined=False
+   problem: cites pages not retrieved: {12}
+How often should I water tomato seedlings?
+   reply: NOT IN GUIDE
+   retrieved [5, 8, 9, 11, 15], cited [], declined=True
+   problem: none
+
+The start of what the model saw for the last question:
+Extracts: [page 8] Maize: weeds and water Weeds compete hardest in the first six
+weeks after emergence. Weed at least twice in this period: first two to three
+weeks after emergence, then again before ...

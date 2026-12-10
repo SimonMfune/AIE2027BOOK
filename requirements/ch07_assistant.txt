@@ -1,0 +1,9 @@
+# Only what the assistant image needs. Versions match VERSIONS.md.
+fastapi==0.165.2
+uvicorn==0.56.0
+pydantic==2.14.4
+httpx==0.29.0
+python-dotenv==1.2.4
+scikit-learn==1.9.1
+numpy==2.5.5
+pypdf==7.3.0

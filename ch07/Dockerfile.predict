@@ -1,0 +1,36 @@
+# Listing 7.4  A Dockerfile for the prediction service  (ch07/Dockerfile.predict)
+# requires: docker
+# From the repository root:
+#   docker build --pull -f ch07/Dockerfile.predict -t income-api .
+
+# Stage 1: install the dependencies into a virtual environment
+FROM python:3.12-slim AS build
+RUN python -m venv /opt/venv
+# Patient downloads: wait up to 2 minutes for data and retry 10 times
+ENV PATH=/opt/venv/bin:$PATH PIP_DEFAULT_TIMEOUT=120 PIP_RETRIES=10
+# Install the libraries, then remove pip: the running service never needs it.
+# The cache mount keeps downloaded packages between builds and across images,
+# so a slow connection downloads each one only once. It is not part of the image.
+COPY requirements/ch07_predict.txt /tmp/requirements.txt
+RUN --mount=type=cache,target=/root/.cache/pip \
+    pip install -r /tmp/requirements.txt \
+ && pip uninstall -y pip
+
+# Stage 2: the image that runs, with no build tools or caches
+FROM python:3.12-slim
+ENV PATH=/opt/venv/bin:$PATH PYTHONUNBUFFERED=1
+# Security fixes the base image has not picked up yet, a non-root user,
+# and no pip in the base image's Python either
+RUN apt-get update && apt-get upgrade -y && rm -rf /var/lib/apt/lists/* \
+ && useradd --create-home --uid 10001 app \
+ && /usr/local/bin/python -m pip uninstall -y pip
+COPY --from=build /opt/venv /opt/venv
+WORKDIR /app
+COPY models/lab03_pipeline.joblib models/
+COPY ch07/listing_07_01.py ch07/
+USER app
+EXPOSE 8000
+HEALTHCHECK --interval=30s --timeout=3s CMD python -c \
+    "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"
+CMD ["uvicorn", "listing_07_01:app", "--app-dir", "ch07", \
+     "--host", "0.0.0.0", "--port", "8000"]

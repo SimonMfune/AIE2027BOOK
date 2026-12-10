@@ -1,0 +1,8 @@
+My NRC is [NRC], call me on [PHONE] about the maize price.
+   {'NRC': 1, 'PHONE': 1}
+Farmer at [PHONE] (nrc [NRC]) asked about armyworm.
+   {'NRC': 1, 'PHONE': 1}
+Email [EMAIL]; my plot is 2.5 ha and I sold 120 bags.
+   {'EMAIL': 1}
+Order 2026/12/08 for 3 bags of seed, total K 1,250.
+   nothing redacted

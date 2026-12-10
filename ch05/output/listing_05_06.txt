@@ -1,0 +1,7 @@
+Allowed to attend (1) or masked (0):
+tensor([[1, 0, 0, 0, 0],
+        [1, 1, 0, 0, 0],
+        [1, 1, 1, 0, 0],
+        [1, 1, 1, 1, 0],
+        [1, 1, 1, 1, 1]], dtype=torch.int32)
+Change in each position's output: [0.0, 0.0, 0.0, 0.0, 1.501]

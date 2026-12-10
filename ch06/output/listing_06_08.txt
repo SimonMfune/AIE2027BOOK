@@ -1,0 +1,4 @@
+inverted Y marking
+   keyword pages: [9, 9]
+   vector pages:  [1, 2, 2, 3, 3]
+   fused pages:   [9, 9, 1, 2, 2]

@@ -1,0 +1,4 @@
+Test accuracy: 0.986
+First five probabilities: [0.969 0.    0.559 0.939 0.175]
+Predicted benign at threshold 0.5: 90
+Predicted benign at threshold 0.9: 79

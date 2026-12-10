@@ -1,0 +1,9 @@
+Hidden shape: (4, 5)  Output shape: (4, 3)
+Share of hidden units switched off by ReLU: 0.6
+Probabilities:
+ [[0.331 0.333 0.337]
+ [0.332 0.333 0.335]
+ [0.404 0.189 0.407]
+ [0.17  0.259 0.572]]
+Each row sums to: [1. 1. 1. 1.]
+Parameters: 38

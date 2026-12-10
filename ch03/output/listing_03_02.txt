@@ -1,0 +1,2 @@
+predict the mean   MAE  65.5   RMSE  74.9
+linear regression  MAE  41.5   RMSE  53.4

@@ -1,0 +1,23 @@
+# Checkpoint 4 answers
+
+Chapter 4: Deep Learning. Try the questions before reading these.
+
+1. **Non-linear activations (Outcome 1)** Without them, each layer is a matrix multiplication plus a bias, and a chain of such layers collapses into a single one. A deep network would then learn nothing a linear model cannot. An activation such as ReLU between layers breaks the collapse, so stacked layers can represent curved and complicated functions.
+
+2. **Logits and the starting loss (Outcome 1)** `nn.CrossEntropyLoss` applies softmax and the log itself, in a combined form that subtracts the largest logit first, so it never overflows (Listing 4.2 shows what goes wrong otherwise). Passing probabilities would apply softmax twice and give wrong gradients. On a 10-class problem, an untrained network guesses roughly evenly, so the loss should start near ln 10 ≈ 2.303. Note that the first-epoch loss printed by Listing 4.9 (about 0.55) is an average over the whole epoch, during which the model is already learning.
+
+3. **Attention (Outcome 5)** Each position compares its query with every position's key by a dot product, turns the scores into weights with softmax, and outputs the weighted average of the values. Dot products grow with the length of the vectors, and large scores push softmax towards putting almost all the weight on one position, where its gradients are close to zero. Dividing by √*d*ₖ keeps the scores at a steady scale whatever the vector length.
+
+4. **One neuron (Outcome 2)** Weighted sum: 2 × 1 + (−1) × 3 + 0.5 = −0.5. ReLU of −0.5 is 0, so the output is 0. Because the input to ReLU is negative, its derivative there is 0, so the gradient of the output with respect to both weights is 0. This unit passes nothing back for this input; if that is true for every input, it has stopped learning.
+
+5. **Changing the target (Outcome 2)** The forward pass is unchanged, so *ŷ* = 0.5. With *y* = 0.5, the loss is (0.5 − 0.5)² = 0, and ∂*L*/∂*ŷ* = 2 × 0 = 0. Every gradient is a multiple of ∂*L*/∂*ŷ*, so ∂*L*/∂𝒘₂ = (0, 0), and so are all the others. The prediction is already perfect, so gradient descent leaves the weights alone.
+
+6. **Missing zero_grad (Outcome 3)** `backward()` adds to the gradients already stored, as Listing 4.5 shows. Without `zero_grad()`, each batch's gradient is added to the sum of all previous ones, so the steps grow larger and point in a stale direction, and the loss rises. Call `opt.zero_grad()` once per batch, before `loss.backward()`, as Listing 4.8 does.
+
+7. **Missing model.eval() (Outcome 3)** The model is in training mode, so dropout switches off a random share of units on every call, and batch normalisation, if present, uses the current batch's statistics. Each evaluation therefore sees a slightly different, weakened network. Call `model.eval()` before evaluating, and wrap the evaluation in `torch.no_grad()`. (`fit` in Listing 4.8 ends with the model in evaluation mode, which is why the score straight after training is correct; later code that calls `model.train()` and does not switch back would produce the symptom.)
+
+8. **No padding (Outcome 4)** Each 3 by 3 convolution without padding loses one pixel on every side. The first convolution gives 26 by 26, pooling gives 13 by 13, the second convolution gives 11 by 11, and pooling gives 5 by 5 (rounding down). The final feature maps are 64 × 5 × 5 = 1,600 numbers instead of 64 × 7 × 7 = 3,136, so the final linear layer must become `nn.Linear(64 * 5 * 5, classes)`. Checked in code: the output shape is (1, 64, 5, 5).
+
+9. **Scratch or pretrained (Outcome 4)** Fine-tune a pretrained network. Three thousand photos, about 600 per class, is too few to train a network to learn good features from scratch without overfitting, while a network pretrained on about 1.2 million photos already has general features such as edges and textures. Start by training only a new head, then unfreeze the last block with a small learning rate. Risks to name: leaf photos differ from the pretrained data, so check validation accuracy per class; photos from the same farm or day may appear in both training and validation sets, which leaks; and a large pretrained model may be too big for the phones in Question 10.
+
+10. **Offline on low-cost phones (Outcome 4)** The model's size in megabytes and its time per image on one CPU core matter most, along with accuracy on the cheapest target phone. If the best model is too large or slow, try quantisation to 8-bit weights, a smaller architecture or a smaller input size, or distillation into a small CNN like the one in Listing 4.10, and re-check accuracy on the same test set after each change.

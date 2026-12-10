@@ -1,0 +1,7 @@
+logistic C=0.01  average precision 0.237
+logistic C=1.0   average precision 0.299
+logistic C=100.0 average precision 0.305
+Registered 'logistic C=100.0' as kopa-default version 1, alias 'champion'
+Champion's default probability for the first test loan: 0.029
+Successfully registered model 'kopa-default'.
+Created version '1' of model 'kopa-default'.

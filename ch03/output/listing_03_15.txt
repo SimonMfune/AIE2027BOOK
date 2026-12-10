@@ -1,0 +1,5 @@
+learning_rate    0.060
+max_leaf_nodes   28
+min_samples_leaf 91
+Cross-validated average precision: 0.218
+Test average precision: 0.379

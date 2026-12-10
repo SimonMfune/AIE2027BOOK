@@ -1,0 +1,2 @@
+Leaky accuracy: 0.87
+Clean accuracy: 0.48  (chance is 0.50)

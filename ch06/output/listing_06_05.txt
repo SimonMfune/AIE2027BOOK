@@ -1,0 +1,7 @@
+20 pages; pages with no text: [20]
+size  40, overlap 10:  67 chunks
+size  80, overlap 20:  36 chunks
+size 200, overlap  0:  19 chunks
+Chunk(id='p11-1', page=11, text='the plants with the pods facing up, off the
+ground, then remove the pods. Groundnuts are at high risk of aflatoxin. Sort out
+broken, shrivelled and mouldy nuts before storage and never eat or sell them.')

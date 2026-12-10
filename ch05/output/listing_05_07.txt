@@ -1,0 +1,7 @@
+948 training tokens, 386 distinct words
+Greedy:    my car was involved in the front left side of our house in the
+           front left side of our house in the
+T = 1.0:   my car was admitted on a microwave and don't have been closed since
+           . i hit the dstv decoder , . policy
+T = 1.0:   my car at our business policy li bus . my hotel and destroyed .
+           electrical fault according to lilongwe . i can't

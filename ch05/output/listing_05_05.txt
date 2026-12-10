@@ -1,0 +1,4 @@
+TF-IDF similarity: 0.00
+Model similarity:  0.40   (384 dimensions)
+'my car was hit on the road': C05 (0.44), C08 (0.44), C15 (0.41)
+'water leaking from the ceiling': C13 (0.40), C02 (0.37), C17 (0.20)

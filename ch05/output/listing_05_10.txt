@@ -1,0 +1,10 @@
+C01: attempts 1, 2.4 s, 453+94 tokens, wrong fields: none
+      policy LI-MTR-204518, date 2026-11-03, amount 18750.0
+C02: attempts 1, 6.1 s, 425+89 tokens, wrong fields: none
+      policy LI-HH-118204, date 2026-10-28, amount 42300.0
+C03: attempts 1, 0.8 s, 436+79 tokens, wrong fields: none
+      policy None, date 2026-11-12, amount 31000.0
+C04: attempts 1, 0.9 s, 431+89 tokens, wrong fields: none
+      policy LI-BUS-300871, date 2026-11-05, amount 96500.0
+C05: attempts 1, 0.9 s, 404+77 tokens, wrong fields: none
+      policy LI-MTR-209933, date None, amount None
