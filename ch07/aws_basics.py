@@ -8,7 +8,15 @@ import json
 import os
 import urllib.request
 
+from pathlib import Path
+
 import boto3
+
+try:  # read AWS_REGION and other settings from .env, if python-dotenv is installed
+    from dotenv import load_dotenv
+    load_dotenv(Path(__file__).resolve().parents[1] / ".env")
+except ImportError:
+    pass
 
 REGION = os.getenv("AWS_REGION", "af-south-1")
 PROJECT = "aie-ch07"
@@ -64,7 +72,18 @@ def log_group():
     return LOG_GROUP
 
 
+def ecs_service_role():
+    """ECS needs a service-linked role in each account. It is usually created with
+    the first cluster, but not always in a new account, so make sure it exists."""
+    iam = client("iam")
+    try:
+        iam.get_role(RoleName="AWSServiceRoleForECS")
+    except iam.exceptions.NoSuchEntityException:
+        iam.create_service_linked_role(AWSServiceName="ecs.amazonaws.com")
+
+
 def cluster():
+    ecs_service_role()
     ecs = client("ecs")
     return ecs.create_cluster(clusterName=PROJECT, tags=TAGS)["cluster"]["clusterArn"]
 
