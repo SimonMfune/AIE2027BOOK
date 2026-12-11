@@ -1,0 +1,7 @@
+C001 owns: ['technology', 'fiction', 'faith', 'faith', 'farming', 'technology', 'faith']
+   B142  faith       Sermons and Grace
+   B133  faith       Learning Scripture
+   B134  faith       Sermons in Psalms
+   B141  faith       Psalms: A Practical Handbook
+   B136  faith       Stories of Community
+New customer, likes farming: ['Fertiliser and Season', 'Learning Fertiliser', 'Beyond Vegetables']

@@ -1,0 +1,6 @@
+300 customers x 144 books, 2463 purchases; fit error 0.195
+   B044  fiction     Beyond Return
+   B047  fiction     Stories of City
+   B081  business    Stories of Entrepreneur
+   B091  technology  Stories of Networks
+   B096  technology  Beyond Data

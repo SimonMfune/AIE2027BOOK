@@ -1,0 +1,6 @@
+first upload stored: True
+same file again stored: False
+files: ['Kulima_field_guide-28b08908356e.pdf']
+pages with no text: {'Kulima_field_guide-28b08908356e.pdf': [20]}
+   0.75  Kulima_field_guide-28b08908356e.pdf  page 6
+   0.50  Kulima_field_guide-28b08908356e.pdf  page 13

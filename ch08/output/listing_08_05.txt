@@ -1,0 +1,7 @@
+135 fields: 119 accepted automatically (0 of them wrong), 16 sent to a person
+   review D05 invoice_number  -              missing
+   review D05 invoice_date    -              missing
+   review D05 total_zmw       -              missing
+   review D08 incident_date   -              missing
+   review D08 amount_zmw      -              missing
+   review D12 policy_number   (not given)    String should match pattern '^LI-(

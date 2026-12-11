@@ -1,0 +1,30 @@
+{"id": "D01", "doc_type": "invoice", "supplier": "Chongwe Agro Supplies Ltd", "invoice_number": "CHO-39714", "invoice_date": "2026-10-18", "total_zmw": 8456.4, "poor_scan": false}
+{"id": "D02", "doc_type": "claim", "claimant_name": "Mwila Banda", "policy_number": "LI-HH-520175", "claim_type": "household", "incident_date": "2026-10-22", "amount_zmw": 4600.0, "poor_scan": false}
+{"id": "D03", "doc_type": "invoice", "supplier": "Lusaka Seed House", "invoice_number": "LUS-74878", "invoice_date": "2026-11-13", "total_zmw": 21935.6, "poor_scan": false}
+{"id": "D04", "doc_type": "claim", "claimant_name": "Natasha Phiri", "policy_number": "LI-BUS-597363", "claim_type": "business", "incident_date": "2026-09-18", "amount_zmw": 13100.0, "poor_scan": false}
+{"id": "D05", "doc_type": "invoice", "supplier": "Copperbelt Packaging Co.", "invoice_number": "COP-60642", "invoice_date": "2026-11-19", "total_zmw": 12104.6, "poor_scan": false}
+{"id": "D06", "doc_type": "claim", "claimant_name": "Joseph Tembo", "policy_number": "LI-HH-709785", "claim_type": "household", "incident_date": "2026-08-19", "amount_zmw": 8050.0, "poor_scan": false}
+{"id": "D07", "doc_type": "invoice", "supplier": "Mumbwa Farm Inputs", "invoice_number": "MUM-29425", "invoice_date": "2026-11-14", "total_zmw": 25438.8, "poor_scan": false}
+{"id": "D08", "doc_type": "claim", "claimant_name": "Grace Lungu", "policy_number": "LI-HH-901421", "claim_type": "household", "incident_date": "2026-10-16", "amount_zmw": 11450.0, "poor_scan": true}
+{"id": "D09", "doc_type": "invoice", "supplier": "Kafue Irrigation & Tools", "invoice_number": "KAF-59404", "invoice_date": "2026-10-09", "total_zmw": 17214.4, "poor_scan": false}
+{"id": "D10", "doc_type": "claim", "claimant_name": "Bwalya Zulu", "policy_number": "LI-HH-903707", "claim_type": "household", "incident_date": "2026-08-21", "amount_zmw": 32200.0, "poor_scan": false}
+{"id": "D11", "doc_type": "invoice", "supplier": "Chongwe Agro Supplies Ltd", "invoice_number": "CHO-32302", "invoice_date": "2026-11-12", "total_zmw": 38546.8, "poor_scan": false}
+{"id": "D12", "doc_type": "claim", "claimant_name": "Esther Mwanza", "policy_number": null, "claim_type": "motor", "incident_date": "2026-08-09", "amount_zmw": 31050.0, "poor_scan": false}
+{"id": "D13", "doc_type": "invoice", "supplier": "Lusaka Seed House", "invoice_number": "LUS-96928", "invoice_date": "2026-09-14", "total_zmw": 43662.4, "poor_scan": false}
+{"id": "D14", "doc_type": "claim", "claimant_name": "Kelvin Sakala", "policy_number": "LI-MTR-298893", "claim_type": "motor", "incident_date": "2026-08-03", "amount_zmw": 15850.0, "poor_scan": false}
+{"id": "D15", "doc_type": "invoice", "supplier": "Copperbelt Packaging Co.", "invoice_number": "COP-56064", "invoice_date": "2026-10-12", "total_zmw": 15022.0, "poor_scan": false}
+{"id": "D16", "doc_type": "claim", "claimant_name": "Ruth Chileshe", "policy_number": "LI-HH-286434", "claim_type": "household", "incident_date": "2026-09-13", "amount_zmw": 45600.0, "poor_scan": false}
+{"id": "D17", "doc_type": "invoice", "supplier": "Mumbwa Farm Inputs", "invoice_number": "MUM-89351", "invoice_date": "2026-09-29", "total_zmw": 8659.4, "poor_scan": false}
+{"id": "D18", "doc_type": "claim", "claimant_name": "Daniel Ngoma", "policy_number": "LI-BUS-779388", "claim_type": "business", "incident_date": "2026-08-17", "amount_zmw": 46500.0, "poor_scan": false}
+{"id": "D19", "doc_type": "invoice", "supplier": "Kafue Irrigation & Tools", "invoice_number": "KAF-83906", "invoice_date": "2026-10-21", "total_zmw": 6281.4, "poor_scan": true}
+{"id": "D20", "doc_type": "claim", "claimant_name": "Mary Daka", "policy_number": "LI-TRV-755477", "claim_type": "travel", "incident_date": "2026-09-15", "amount_zmw": 31750.0, "poor_scan": false}
+{"id": "D21", "doc_type": "invoice", "supplier": "Chongwe Agro Supplies Ltd", "invoice_number": "CHO-58492", "invoice_date": "2026-10-19", "total_zmw": 56434.0, "poor_scan": false}
+{"id": "D22", "doc_type": "claim", "claimant_name": "Peter Kasonde", "policy_number": "LI-TRV-960799", "claim_type": "travel", "incident_date": "2026-10-26", "amount_zmw": 38550.0, "poor_scan": false}
+{"id": "D23", "doc_type": "invoice", "supplier": "Lusaka Seed House", "invoice_number": "LUS-79328", "invoice_date": "2026-11-04", "total_zmw": null, "poor_scan": false}
+{"id": "D24", "doc_type": "claim", "claimant_name": "Alice Mumba", "policy_number": "LI-TRV-405813", "claim_type": "travel", "incident_date": "2026-09-05", "amount_zmw": 53100.0, "poor_scan": false}
+{"id": "D25", "doc_type": "invoice", "supplier": "Copperbelt Packaging Co.", "invoice_number": "COP-57364", "invoice_date": "2026-10-02", "total_zmw": 18490.4, "poor_scan": false}
+{"id": "D26", "doc_type": "claim", "claimant_name": "Felix Chanda", "policy_number": "LI-TRV-620773", "claim_type": "travel", "incident_date": "2026-11-08", "amount_zmw": 12300.0, "poor_scan": true}
+{"id": "D27", "doc_type": "invoice", "supplier": "Mumbwa Farm Inputs", "invoice_number": "MUM-21004", "invoice_date": "2026-09-18", "total_zmw": 31157.6, "poor_scan": false}
+{"id": "D28", "doc_type": "claim", "claimant_name": "Ireen Musonda", "policy_number": "LI-TRV-880197", "claim_type": "travel", "incident_date": "2026-09-15", "amount_zmw": 34950.0, "poor_scan": false}
+{"id": "D29", "doc_type": "invoice", "supplier": "Kafue Irrigation & Tools", "invoice_number": "KAF-66958", "invoice_date": "2026-09-21", "total_zmw": 30084.6, "poor_scan": false}
+{"id": "D30", "doc_type": "claim", "claimant_name": "Moses Hamweemba", "policy_number": "LI-HH-186135", "claim_type": "household", "incident_date": "2026-09-07", "amount_zmw": 19550.0, "poor_scan": false}

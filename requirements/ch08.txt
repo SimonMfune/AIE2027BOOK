@@ -1,2 +1,2 @@
--r base.txt
-# Further pins added when Chapter 8 is drafted.
+-r ch07.txt
+streamlit==1.68.0

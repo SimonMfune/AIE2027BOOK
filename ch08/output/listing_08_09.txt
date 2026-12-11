@@ -1,0 +1,5 @@
+300 customers, 2 held-out purchases each
+method                     precision@5  recall@5
+best sellers (baseline)          0.045     0.113
+content-based                    0.042     0.105
+matrix factorisation             0.064     0.160

@@ -1,0 +1,7 @@
+APPROVAL NEEDED: place_order {'compound_d': 8, 'urea': 6, 'maize_seed': 2}
+ended: answered
+  step 1: get_prices -> {"compound_d": 950, "urea": 1100, "maize_see
+  step 2: check_stock -> {"compound_d": 40, "urea": 6, "maize_seed": 
+  step 3: rain_forecast -> {"mm_per_day": [0, 0, 4, 12, 25, 30, 18]}
+  step 4: place_order -> {"ordered": {"compound_d": 8, "urea": 6, "ma
+  step 5: answer -> 

@@ -1,0 +1,9 @@
+Run with Streamlit's AppTest, the field guide uploaded and a stub model:
+warning   | Kulima_field_guide-28b08908356e.pdf: pages [20] have no text (scanned?)
+          | and cannot be searched
+user      | How many maize plants per hectare?
+assistant | Aim for about 50,000 plants per hectare [1].
+          | - [Kulima_field_guide-28b08908356e.pdf, page 6]
+          |   (app/static/uploads/Kulima_field_guide-28b08908356e.pdf#page=6)
+user      | What is the price of tomatoes?
+assistant | NOT IN DOCUMENTS

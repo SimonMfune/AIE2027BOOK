@@ -1,0 +1,145 @@
+book_id,title,author,genre,description,price_zmw
+B001,A Guide to Crops,Mapalo Phiri,farming,"A farming book about poultry, smallholder, seed, farm, market, soil.",320
+B002,Livestock in Season,Mutale Hamoonga,farming,"A farming book about crops, fertiliser, seed, season, market, drought.",180
+B003,Stories of Vegetables,Mwila Lungu,farming,"A farming book about fertiliser, maize, farm, soil, harvest, smallholder.",120
+B004,Beyond Vegetables,Luyando Chirwa,farming,"A farming book about smallholder, fertiliser, irrigation, market, drought, farm.",450
+B005,Seed: A Practical Handbook,Kondwani Sakala,farming,"A farming book about soil, maize, harvest, seed, crops, livestock.",250
+B006,Stories of Irrigation,Natasha Zulu,farming,"A farming book about smallholder, poultry, season, vegetables, irrigation, fertiliser.",120
+B007,A Guide to Vegetables,Chipo Nkhoma,farming,"A farming book about fertiliser, market, poultry, season, smallholder, farm.",180
+B008,Learning Fertiliser,Chipo Zulu,farming,"A farming book about livestock, soil, market, seed, farm, fertiliser.",120
+B009,The Irrigation of Harvest,Mapalo Siame,farming,"A farming book about livestock, irrigation, drought, market, soil, maize.",120
+B010,Irrigation: A Practical Handbook,Mwila Banda,farming,"A farming book about season, livestock, vegetables, crops, maize, market.",120
+B011,The Farm of Season,Luyando Phiri,farming,"A farming book about crops, irrigation, livestock, smallholder, drought, harvest.",250
+B012,A Guide to Poultry,Mutale Hamoonga,farming,"A farming book about vegetables, market, irrigation, drought, seed, season.",450
+B013,Fertiliser and Season,Kunda Sakala,farming,"A farming book about smallholder, drought, season, livestock, irrigation, crops.",250
+B014,Season: A Practical Handbook,Mutale Siame,farming,"A farming book about maize, drought, irrigation, smallholder, poultry, vegetables.",450
+B015,The Fertiliser of Harvest,Mapalo Nkhoma,farming,"A farming book about farm, vegetables, poultry, seed, drought, market.",250
+B016,The Drought of Seed,Kondwani Mulenga,farming,"A farming book about smallholder, maize, farm, market, poultry, livestock.",250
+B017,Farm: A Practical Handbook,Kunda Lungu,farming,"A farming book about harvest, poultry, vegetables, market, fertiliser, smallholder.",320
+B018,The Soil of Market,Natasha Hamoonga,farming,"A farming book about smallholder, farm, fertiliser, harvest, livestock, season.",250
+B019,A Guide to Railway,Mapalo Zulu,history,"A history book about Lusaka, chief, letters, Kabwe, colonial, Barotseland.",250
+B020,Beyond Kabwe,Mapalo Mulenga,history,"A history book about Barotseland, century, copper, colonial, kingdom, mine.",250
+B021,Railway and Century,Mubanga Lungu,history,"A history book about independence, archive, mine, kingdom, nation, copper.",250
+B022,Century and Kabwe,Kunda Kapata,history,"A history book about Barotseland, nation, kingdom, century, copper, chief.",250
+B023,Stories of Archive,Bwalya Mwale,history,"A history book about railway, chief, nation, century, independence, Kabwe.",120
+B024,Nation in Barotseland,Nalucha Zulu,history,"A history book about independence, Kabwe, war, Lusaka, archive, railway.",180
+B025,Learning Letters,Natasha Sakala,history,"A history book about colonial, Barotseland, mine, independence, Kabwe, archive.",450
+B026,Beyond Independence,Kondwani Phiri,history,"A history book about Kabwe, colonial, copper, archive, railway, mine.",450
+B027,The Nation of War,Mubanga Kapata,history,"A history book about letters, nation, colonial, kingdom, copper, railway.",320
+B028,The Century of Letters,Bwalya Mwale,history,"A history book about kingdom, mine, century, colonial, archive, Kabwe.",250
+B029,The Century of Mine,Natasha Lungu,history,"A history book about war, Lusaka, nation, chief, independence, railway.",450
+B030,Stories of Nation,Mwila Banda,history,"A history book about independence, war, kingdom, letters, Kabwe, copper.",120
+B031,The Copper of Archive,Thandiwe Tembo,history,"A history book about century, Kabwe, colonial, archive, letters, war.",250
+B032,Stories of Copper,Natasha Zulu,history,"A history book about Lusaka, chief, nation, railway, kingdom, Kabwe.",320
+B033,The Copper of Mine,Mwila Zulu,history,"A history book about Kabwe, letters, chief, colonial, nation, copper.",320
+B034,Stories of Lusaka,Thandiwe Hamoonga,history,"A history book about Lusaka, Barotseland, independence, nation, chief, century.",320
+B035,Century: A Practical Handbook,Natasha Kapata,history,"A history book about chief, Kabwe, letters, war, independence, mine.",250
+B036,Barotseland and Lusaka,Thandiwe Zulu,history,"A history book about Barotseland, chief, mine, century, copper, independence.",450
+B037,Return and City,Kondwani Banda,fiction,"A fiction book about friendship, wedding, love, mystery, rain, betrayal.",250
+B038,River and Rain,Natasha Chirwa,fiction,"A fiction book about return, river, wedding, family, friendship, secret.",320
+B039,Family and Rain,Thandiwe Malama,fiction,"A fiction book about river, love, mystery, betrayal, secret, family.",120
+B040,Beyond Family,Mwila Chirwa,fiction,"A fiction book about dream, wedding, city, river, return, love.",450
+B041,Rain in Dream,Nalucha Zulu,fiction,"A fiction book about love, rain, wedding, dream, return, family.",450
+B042,Secret in Love,Kunda Zulu,fiction,"A fiction book about secret, mystery, village, friendship, river, betrayal.",450
+B043,Stories of Betrayal,Mutale Nkhoma,fiction,"A fiction book about love, betrayal, rain, village, return, secret.",450
+B044,Beyond Return,Chanda Nkhoma,fiction,"A fiction book about secret, mystery, betrayal, dream, return, love.",320
+B045,Beyond Wedding,Bwalya Siame,fiction,"A fiction book about river, wedding, secret, return, city, village.",450
+B046,Learning Journey,Natasha Lungu,fiction,"A fiction book about mystery, wedding, betrayal, river, dream, city.",120
+B047,Stories of City,Chanda Chirwa,fiction,"A fiction book about village, secret, river, journey, dream, mystery.",180
+B048,Beyond Betrayal,Mwila Mulenga,fiction,"A fiction book about wedding, river, village, friendship, return, rain.",120
+B049,The Dream of Betrayal,Mubanga Lungu,fiction,"A fiction book about friendship, village, return, mystery, love, wedding.",180
+B050,Learning Village,Bwalya Malama,fiction,"A fiction book about secret, dream, river, mystery, family, city.",120
+B051,Stories of Journey,Mubanga Lungu,fiction,"A fiction book about love, wedding, dream, return, mystery, city.",120
+B052,Journey: A Practical Handbook,Chanda Banda,fiction,"A fiction book about family, dream, journey, wedding, betrayal, river.",180
+B053,Beyond Mystery,Chipo Hamoonga,fiction,"A fiction book about betrayal, secret, rain, journey, love, city.",320
+B054,Learning Love,Kunda Hamoonga,fiction,"A fiction book about love, rain, wedding, journey, mystery, friendship.",250
+B055,School and Colours,Kondwani Nkhoma,children,"A children book about tortoise, bedtime, lion, colours, animals, counting.",450
+B056,A Guide to Picture,Nalucha Tembo,children,"A children book about adventure, colours, tortoise, bedtime, school, lion.",250
+B057,Stories of Tortoise,Kunda Chirwa,children,"A children book about lion, counting, tortoise, adventure, bedtime, rhymes.",180
+B058,Picture and School,Chipo Lungu,children,"A children book about picture, adventure, lion, tortoise, stories, colours.",250
+B059,A Guide to Stories,Thandiwe Sakala,children,"A children book about animals, bedtime, lion, counting, friends, colours.",320
+B060,Lion: A Practical Handbook,Mapalo Chirwa,children,"A children book about bedtime, school, adventure, counting, picture, lion.",120
+B061,Adventure in Picture,Mubanga Sakala,children,"A children book about hare, stories, tortoise, picture, adventure, lion.",180
+B062,A Guide to Lion,Mwila Malama,children,"A children book about hare, adventure, friends, counting, colours, rhymes.",320
+B063,Stories: A Practical Handbook,Mubanga Hamoonga,children,"A children book about lion, hare, counting, bedtime, rhymes, tortoise.",320
+B064,Animals in Hare,Bwalya Kapata,children,"A children book about picture, tortoise, animals, school, friends, bedtime.",320
+B065,Friends in Rhymes,Kondwani Tembo,children,"A children book about animals, lion, tortoise, bedtime, school, counting.",180
+B066,The Bedtime of School,Chanda Kapata,children,"A children book about animals, colours, hare, friends, lion, school.",120
+B067,Colours: A Practical Handbook,Luyando Zulu,children,"A children book about colours, picture, adventure, school, animals, hare.",180
+B068,Stories of School,Mutale Banda,children,"A children book about picture, friends, bedtime, colours, school, animals.",180
+B069,Stories of Picture,Kondwani Mulenga,children,"A children book about bedtime, rhymes, school, lion, stories, friends.",250
+B070,Beyond Animals,Mwila Nkhoma,children,"A children book about rhymes, picture, stories, bedtime, adventure, hare.",250
+B071,Beyond Colours,Chisomo Mwale,children,"A children book about lion, colours, hare, stories, friends, animals.",250
+B072,A Guide to Rhymes,Bwalya Siame,children,"A children book about bedtime, lion, friends, adventure, tortoise, animals.",320
+B073,The Entrepreneur of Business,Bwalya Phiri,business,"A business book about small, savings, entrepreneur, trade, loan, accounts.",120
+B074,Loan: A Practical Handbook,Mwila Sakala,business,"A business book about budget, money, accounts, investment, business, trade.",320
+B075,Money in Market,Mapalo Banda,business,"A business book about savings, budget, loan, business, small, customers.",250
+B076,The Savings of Shop,Chanda Mwale,business,"A business book about investment, accounts, market, trade, loan, shop.",450
+B077,Customers: A Practical Handbook,Chipo Siame,business,"A business book about shop, customers, investment, savings, money, budget.",450
+B078,The Money of Savings,Chanda Phiri,business,"A business book about shop, savings, money, small, profit, accounts.",180
+B079,Accounts: A Practical Handbook,Kondwani Phiri,business,"A business book about business, investment, loan, customers, accounts, shop.",320
+B080,Stories of Customers,Mutale Kapata,business,"A business book about savings, market, small, budget, trade, profit.",250
+B081,Stories of Entrepreneur,Bwalya Zulu,business,"A business book about small, accounts, investment, budget, profit, customers.",320
+B082,Beyond Profit,Nalucha Nkhoma,business,"A business book about investment, accounts, loan, customers, market, small.",450
+B083,Stories of Investment,Chipo Chirwa,business,"A business book about loan, money, small, accounts, investment, trade.",120
+B084,The Budget of Market,Mwila Banda,business,"A business book about entrepreneur, money, loan, accounts, customers, trade.",180
+B085,Shop and Customers,Bwalya Hamoonga,business,"A business book about loan, savings, shop, business, accounts, money.",180
+B086,Shop and Money,Mutale Kapata,business,"A business book about business, market, trade, accounts, profit, entrepreneur.",450
+B087,Budget in Entrepreneur,Mapalo Phiri,business,"A business book about loan, small, entrepreneur, savings, money, shop.",120
+B088,Market and Customers,Kondwani Mulenga,business,"A business book about savings, loan, budget, business, entrepreneur, trade.",250
+B089,Beyond Loan,Natasha Banda,business,"A business book about investment, savings, market, entrepreneur, loan, budget.",450
+B090,Learning Money,Chanda Chirwa,business,"A business book about accounts, shop, savings, customers, investment, business.",120
+B091,Stories of Networks,Natasha Zulu,technology,"A technology book about intelligence, apps, programming, digital, networks, internet.",120
+B092,Stories of Python,Luyando Mwale,technology,"A technology book about code, programming, phone, internet, Python, data.",180
+B093,Stories of Apps,Chanda Siame,technology,"A technology book about Python, internet, digital, software, code, apps.",120
+B094,A Guide to Phone,Kondwani Mulenga,technology,"A technology book about programming, computers, data, phone, networks, artificial.",120
+B095,Learning Internet,Luyando Chirwa,technology,"A technology book about code, software, computers, Python, intelligence, internet.",250
+B096,Beyond Data,Chanda Chirwa,technology,"A technology book about phone, software, code, programming, internet, data.",250
+B097,A Guide to Software,Thandiwe Malama,technology,"A technology book about software, phone, code, apps, networks, internet.",250
+B098,Beyond Phone,Mwila Tembo,technology,"A technology book about Python, intelligence, phone, internet, networks, computers.",450
+B099,The Data of Networks,Chisomo Zulu,technology,"A technology book about data, computers, artificial, internet, code, Python.",450
+B100,A Guide to Computers,Mapalo Kapata,technology,"A technology book about internet, computers, phone, software, Python, artificial.",120
+B101,Learning Code,Mwila Phiri,technology,"A technology book about internet, apps, code, software, phone, Python.",320
+B102,Computers in Data,Kunda Phiri,technology,"A technology book about data, artificial, software, networks, Python, intelligence.",180
+B103,Beyond Computers,Thandiwe Kapata,technology,"A technology book about apps, computers, code, intelligence, networks, software.",180
+B104,Phone and Data,Chanda Mulenga,technology,"A technology book about apps, data, networks, programming, software, Python.",250
+B105,Learning Phone,Mutale Mulenga,technology,"A technology book about networks, data, digital, Python, artificial, computers.",180
+B106,Computers and Python,Kondwani Banda,technology,"A technology book about code, data, phone, apps, programming, software.",250
+B107,Intelligence in Code,Mwila Lungu,technology,"A technology book about phone, Python, data, software, digital, artificial.",180
+B108,Computers: A Practical Handbook,Mutale Lungu,technology,"A technology book about digital, software, networks, phone, computers, data.",320
+B109,Exercise in Hygiene,Kondwani Malama,health,"A health book about babies, mind, exercise, food, cooking, healthy.",120
+B110,Stories of Malaria,Bwalya Mwale,health,"A health book about malaria, hygiene, mind, sleep, healthy, nutrition.",320
+B111,A Guide to Mothers,Mutale Phiri,health,"A health book about mind, mothers, hygiene, water, nutrition, sleep.",180
+B112,Learning Mind,Nalucha Mwale,health,"A health book about babies, cooking, mothers, mind, nutrition, healthy.",320
+B113,Stories of Exercise,Bwalya Lungu,health,"A health book about mothers, nutrition, malaria, exercise, sleep, healthy.",180
+B114,Water and Clinic,Chipo Zulu,health,"A health book about babies, nutrition, clinic, mothers, hygiene, sleep.",450
+B115,Hygiene: A Practical Handbook,Chanda Kapata,health,"A health book about hygiene, nutrition, clinic, food, sleep, water.",450
+B116,A Guide to Malaria,Kunda Malama,health,"A health book about food, hygiene, water, babies, malaria, mothers.",180
+B117,Clinic in Malaria,Chipo Siame,health,"A health book about mothers, nutrition, healthy, mind, water, sleep.",120
+B118,Stories of Mothers,Chanda Kapata,health,"A health book about healthy, cooking, clinic, food, malaria, exercise.",450
+B119,A Guide to Hygiene,Kondwani Zulu,health,"A health book about healthy, sleep, babies, clinic, hygiene, mind.",450
+B120,Clinic: A Practical Handbook,Chipo Siame,health,"A health book about mind, clinic, malaria, cooking, healthy, mothers.",450
+B121,Babies in Clinic,Thandiwe Kapata,health,"A health book about malaria, water, sleep, hygiene, mothers, healthy.",180
+B122,Beyond Cooking,Mwila Mwale,health,"A health book about healthy, nutrition, exercise, water, sleep, malaria.",320
+B123,Water and Babies,Chipo Sakala,health,"A health book about clinic, food, babies, nutrition, mind, hygiene.",320
+B124,Sleep: A Practical Handbook,Chanda Zulu,health,"A health book about nutrition, malaria, clinic, food, cooking, water.",120
+B125,A Guide to Cooking,Bwalya Banda,health,"A health book about clinic, babies, nutrition, sleep, exercise, cooking.",180
+B126,Learning Clinic,Luyando Zulu,health,"A health book about babies, nutrition, mind, food, clinic, hygiene.",180
+B127,Community and Grace,Kunda Kapata,faith,"A faith book about psalms, family, scripture, community, hope, peace.",180
+B128,Church and Hope,Mubanga Tembo,faith,"A faith book about family, prayer, grace, peace, faith, scripture.",320
+B129,Stories of Devotion,Chipo Hamoonga,faith,"A faith book about scripture, psalms, family, devotion, sermons, hope.",120
+B130,Church: A Practical Handbook,Chipo Malama,faith,"A faith book about church, prayer, grace, community, family, sermons.",250
+B131,Faith in Family,Nalucha Phiri,faith,"A faith book about grace, scripture, family, church, prayer, peace.",450
+B132,Psalms and Scripture,Thandiwe Mulenga,faith,"A faith book about hope, scripture, community, psalms, family, peace.",450
+B133,Learning Scripture,Nalucha Zulu,faith,"A faith book about grace, sermons, hope, psalms, peace, devotion.",250
+B134,Sermons in Psalms,Mubanga Malama,faith,"A faith book about community, prayer, family, devotion, scripture, peace.",180
+B135,Beyond Hope,Chisomo Phiri,faith,"A faith book about church, psalms, family, scripture, grace, peace.",250
+B136,Stories of Community,Natasha Tembo,faith,"A faith book about faith, prayer, scripture, family, grace, sermons.",250
+B137,Learning Devotion,Chanda Tembo,faith,"A faith book about prayer, grace, church, scripture, psalms, hope.",450
+B138,Peace in Scripture,Chisomo Kapata,faith,"A faith book about faith, grace, sermons, scripture, hope, peace.",320
+B139,Stories of Sermons,Chipo Chirwa,faith,"A faith book about sermons, hope, devotion, community, grace, prayer.",450
+B140,The Community of Peace,Chanda Mwale,faith,"A faith book about sermons, hope, devotion, psalms, family, grace.",320
+B141,Psalms: A Practical Handbook,Mutale Zulu,faith,"A faith book about family, sermons, community, hope, church, grace.",180
+B142,Sermons and Grace,Nalucha Tembo,faith,"A faith book about grace, psalms, hope, devotion, community, peace.",320
+B143,The Grace of Community,Kondwani Lungu,faith,"A faith book about sermons, grace, scripture, church, devotion, community.",450
+B144,Learning Grace,Thandiwe Siame,faith,"A faith book about prayer, family, psalms, grace, faith, scripture.",180

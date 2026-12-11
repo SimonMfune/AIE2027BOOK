@@ -1,0 +1,16 @@
+{"doc": "D05", "field": "invoice_number", "value": null, "problem": "missing"}
+{"doc": "D05", "field": "invoice_date", "value": null, "problem": "missing"}
+{"doc": "D05", "field": "total_zmw", "value": null, "problem": "missing"}
+{"doc": "D08", "field": "incident_date", "value": null, "problem": "missing"}
+{"doc": "D08", "field": "amount_zmw", "value": null, "problem": "missing"}
+{"doc": "D12", "field": "policy_number", "value": "(not given)", "problem": "String should match pattern '^LI-(MTR|HH|TRV|BUS)-\\d{6}$'"}
+{"doc": "D15", "field": "invoice_number", "value": null, "problem": "missing"}
+{"doc": "D15", "field": "invoice_date", "value": null, "problem": "missing"}
+{"doc": "D15", "field": "total_zmw", "value": null, "problem": "missing"}
+{"doc": "D19", "field": "invoice_number", "value": "KAF-839O6", "problem": "String should match pattern '^[A-Z]{3}-\\d{5}$'"}
+{"doc": "D23", "field": "total_zmw", "value": null, "problem": "missing"}
+{"doc": "D25", "field": "invoice_number", "value": null, "problem": "missing"}
+{"doc": "D25", "field": "invoice_date", "value": null, "problem": "missing"}
+{"doc": "D25", "field": "total_zmw", "value": null, "problem": "missing"}
+{"doc": "D26", "field": "incident_date", "value": null, "problem": "missing"}
+{"doc": "D26", "field": "amount_zmw", "value": null, "problem": "missing"}

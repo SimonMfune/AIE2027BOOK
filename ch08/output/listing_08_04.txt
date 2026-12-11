@@ -1,0 +1,7 @@
+invoice problems: none
+claim claimant_name: String should match pattern '^[A-Z][a-z]+( [A-Z][a-z]+)+$'
+claim policy_number: String should match pattern '^LI-(MTR|HH|TRV|BUS)-\d{6}$'
+claim claim_type: Input should be 'motor', 'household', 'travel' or 'business'
+claim incident_date: Input should be less than or equal to 2026-12-10
+claim amount_zmw: missing
+grounded: True False

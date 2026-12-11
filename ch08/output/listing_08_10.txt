@@ -1,0 +1,3 @@
+tools: ['check_stock', 'get_prices', 'rain_forecast', 'place_order']
+check_stock: {"compound_d": 40, "urea": 6, "maize_seed": 12}
+place_order: {"error": "refused", "cost": 8800, "short": {"urea": 8}}
